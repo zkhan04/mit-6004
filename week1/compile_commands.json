@@ -1,0 +1,14 @@
+[
+  {
+    "file": "huffman.cpp",
+    "arguments": [
+      "/usr/bin/g++",
+      "huffman.cpp",
+      "-std=c++23",
+      "-o",
+      "huffman"
+    ],
+    "directory": "/Users/zkhan/Documents/compsci/mit-6004/week1",
+    "output": "huffman"
+  }
+]
